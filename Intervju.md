@@ -52,6 +52,10 @@ Pitanja za dodavanje biljeski :
 
 2. Da li imaju odredjena pravila prilikom unosa teme kao npr. mora imati najmanje pet znakova i slicno?
 
+3. Da li postoji ogranicenje koliko jedan korisnik moze da doda biljeski u toku jednog dana?
+
+
+
 
 
 
