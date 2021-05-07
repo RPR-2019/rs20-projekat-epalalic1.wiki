@@ -72,7 +72,44 @@ Pitanja za dodavanje biljeski :
 
 8. Da li korisnik moze da sacuva skicu biljeske kako bi je mogao doraditi nekad kasnije?
 
+Odgovori na pitanja:
 
+1. Korisnici ove aplikacije mogu biti učenici ili studenti.
+2. Korisnik može da odabere predmet iz kojeg želi bilješke.
+3. Korisnik može imati ponuđenu listu grupa bilješki. Osim toga, poželjno je dodati i search kako bi se bilješke mogle pretraživati po nazivu ili grupi (predmetu) kojoj pripadaju. 
+4. Korisnik treba imati mogućnost kreiranja svog profila.
+5. Ako se pod temom podrazumijeva predmet kojem bilješka pripada ili neka odgovarajuća grupa, da. Ako se pod temom podrazumijeva neki naziv bilješke, ne. Bilješke trebaju imati jedinstvene nazive,
+6. Omogućite pregled profila drugih korisnika, kao i ostavljanje poruka/komentara na određene bilješke. Ako omogućite pregled tuđih bilješki, pobrinite se da korisnik ima mogućnost odabira da li želi da se bilješka vidi javno ili da ipak bude privatna.
+7. Da.
+8. Da.
+9. Dodajte neki vid ocjenjivanja bilješki, recimo od 1 do 5 ili nešto slično. 
+10. Da.
+11. Ovo neka ostane Vama na izbor.
+12. Da, poželjno je da postoji help opcija sa nekim osnovnim uputstvima za korištenje aplikacije.
+
+Odgovori na itanja ako korisnik moze da napravi svoj profil:
+
+1. Samo korisnici koji imaju profil mogu postavljati bilješke.
+2. Samo oni korisnici koji imaju profil mogu komentarisati bilješke.
+3. Samo oni korisnici koji imaju profil mogu ocjenjivati bilješke.
+4. Prilikom izrade profila potrebno je unijeti ime, prezime, username, email i šifru. Osim toga dodajte da korisnik bira status, da li je student ili učenik ili neka treća kategorija. 
+5. Nijedno polje ne smije ostati prazno. Username ne smije biti kraći od 6 karaktera. Email mora biti validan. Password mora imati minimalno 8 karaktera, jedno veliko slovo, jedno malo slovo, broj i specijalni karakter.
+6. Ovo neka bude Vaš izbor.
+7. Kako se ne može validirati datum rođenja, te svaki korisnik može unijeti datum rođenja kakav želi, ta informacija nije od presudnog značaja, te ne bi trebala utjecati na kreiranje profila.
+8. Jedan korisnik može pretraživati druge profile po Imenu i prezimenu ili username-u. Pretraga bilješki se može vršiti po nazivu bilješki ili po grupi/predmetu/temi kojoj pripadaju.
+9. Da.
+10. Ne.
+
+Odgovori na pitanja za dodavanje bilješki:
+
+1. Samo korisnici koji imaju kreiran profil mogu dodavati bilješke.
+2. Tema bilješke ne smije ostati prazna.
+3. Ne.
+4. Da.
+5. Da.
+6. Kako bi spremili bilješku? Kojeg tipa bi bio fajl? Možda bi se trebali ipak ograničiti na to da bilješke možete dodavati jedino direktno iz aplikacije.
+7. Da. Bilješke trebaju imati status javne ili privatne bilješke.
+8. Ovo ostavljam Vama na izbor.
 
 
 
